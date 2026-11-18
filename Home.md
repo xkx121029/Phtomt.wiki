@@ -6,21 +6,53 @@
 - 支持三形态路由：手机操控 / 编码委托 / 纯对话。
 - 内置编码运行时（Node + ICU + `agent-host`）随 APK 分发，可在设备内执行编码任务。
 
-## 从这里开始
+## 入门
 
-| 页面 | 适合谁 |
+| 页面 | 内容 |
 |---|---|
-| [快速开始](Quick-Start) | 第一次把项目跑起来 |
-| [功能总览](Features) | 想知道它能做什么 |
-| [配置说明](Configuration) | 模型、动作模式、通道、构建参数在哪配 |
-| [构建与发版](Build-and-Release) | 出包、发版、补挂 Gitee 附件 |
-| [渠道模型](Channels) | 搞清楚 `main` 与 `nightly` 的差别 |
-| [架构说明](Architecture) | 改代码前先了解模块边界 |
-| [设备通道](Device-Provider) | 无障碍 / Shizuku / Termux 怎么工作 |
-| [编码运行时](Coding-Runtime) | 手机内跑 Node 与环境组件 |
+| [快速开始](Quick-Start) | 环境、首次同步、构建、安装 |
+| [功能总览](Features) | 三形态、设备操作域、扩展能力 |
+| [常见问题](FAQ) | 兼容性、体积、渠道、升级 |
+| [术语表](Glossary) | 全站术语对照 |
+
+## 使用与配置
+
+| 页面 | 内容 |
+|---|---|
+| [配置说明](Configuration) | 构建期参数、运行期设置、机器级变量 |
+| [设备通道](Device-Provider) | 无障碍 / Shizuku / Termux 与 AIDL 契约 |
+| [编码运行时](Coding-Runtime) | Node、ICU、env 组件与校验 |
+| [技能与 MCP](Skills-and-MCP) | 两种扩展方式与执行网关 |
+| [浏览器通道](Browser) | 无头浏览、白名单与约束 |
+| [数字助理与通知](Assistant-and-Notifications) | 助理入口、通知索引、降级提示 |
+| [虚拟副屏](Virtual-Display) | overlay display 的设计与边界 |
+| [界面与主题](UI-Theme-Overlay) | 浮层服务、四条主题轴、动效约束 |
+
+## 原理
+
+| 页面 | 内容 |
+|---|---|
+| [架构说明](Architecture) | 模块职责与依赖方向 |
+| [任务流水线](Task-Pipeline) | 七段流程与观测点 |
+| [提示词体系](Prompts) | 编目、正文、装配三层 |
+| [安全与隐私](Security-and-Privacy) | 数据边界、权限、外部输入 |
+
+## 构建与发布
+
+| 页面 | 内容 |
+|---|---|
+| [构建与发版](Build-and-Release) | 触发关系、两道硬断言、Gitee 补挂 |
+| [渠道模型](Channels) | main=beta / nightly=dev 与合并规则 |
+| [可选构建模块](Build-Modules) | 模块开关与兼容性校验 |
+| [官网与下载站](Website) | 站点结构、数据来源、部署 |
+| [故障排查](Troubleshooting) | 坏包识别、CI 三类红、排障路径 |
+
+## 开发
+
+| 页面 | 内容 |
+|---|---|
 | [开发指南](Development) | 目录约定、静态检查、提交规范 |
-| [故障排查](Troubleshooting) | 装包失败、功能缺失、CI 报错 |
-| [常见问题](FAQ) | 兼容性、体积、数据与升级 |
+| [测试与评测](Testing) | 单测、场景工具、提示词回归、真机清单 |
 
 ## 两条发布渠道
 
@@ -29,7 +61,7 @@
 | `main` | 稳定（偏旧，挑选用） | beta | `0.2.<buildNumber>-beta` |
 | `nightly` | 每日构建 | dev | `0.2.<buildNumber>-dev` |
 
-两条分支都保留，互不替代。运行时闭包（`libnode.so`、三个 `libicu*`、`assets/agent-host/host-stdio.js`）、签名、包名**不允许有差异**，差异只允许出现在版本号、渠道标记与发布配置上。
+运行时闭包（`libnode.so`、三个 `libicu*`、`assets/agent-host/host-stdio.js`）、签名、包名**不允许有差异**；差异只允许在版本号、渠道标记与发布配置上。
 
 ## 仓库
 
