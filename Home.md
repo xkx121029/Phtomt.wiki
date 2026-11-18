@@ -11,10 +11,16 @@
 | 页面 | 适合谁 |
 |---|---|
 | [快速开始](Quick-Start) | 第一次把项目跑起来 |
+| [功能总览](Features) | 想知道它能做什么 |
+| [配置说明](Configuration) | 模型、动作模式、通道、构建参数在哪配 |
 | [构建与发版](Build-and-Release) | 出包、发版、补挂 Gitee 附件 |
 | [渠道模型](Channels) | 搞清楚 `main` 与 `nightly` 的差别 |
 | [架构说明](Architecture) | 改代码前先了解模块边界 |
+| [设备通道](Device-Provider) | 无障碍 / Shizuku / Termux 怎么工作 |
+| [编码运行时](Coding-Runtime) | 手机内跑 Node 与环境组件 |
+| [开发指南](Development) | 目录约定、静态检查、提交规范 |
 | [故障排查](Troubleshooting) | 装包失败、功能缺失、CI 报错 |
+| [常见问题](FAQ) | 兼容性、体积、数据与升级 |
 
 ## 两条发布渠道
 
