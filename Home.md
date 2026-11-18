@@ -15,6 +15,19 @@
 | [常见问题](FAQ) | 兼容性、体积、渠道、升级 |
 | [术语表](Glossary) | 全站术语对照 |
 
+## 复刻手册（照着做能重搭）
+
+| 页面 | 内容 |
+|---|---|
+| [复刻路线](Reproduction-Guide) | 八步流程与五个常见错误 |
+| [模块与目录](Module-Layout) | 14 个模块、包树、依赖方向 |
+| [构建参考](Build-Reference) | 工具链版本、版本号算法、签名、打包 |
+| [运行时契约](Runtime-Contracts) | AIDL 方法、权限、Manifest 组件 |
+| [资产与工具链](Assets-and-Toolchain) | assets、jniLibs 清单、生成脚本 |
+| [CI 流水线](CI-Pipeline) | 19 个步骤、secrets、三道断言 |
+| [数据与依赖注入](Data-and-DI) | 存储选型、Koin 单例 |
+| [页面与导航](UI-Screens) | Tab、页面目录、Activity |
+
 ## 使用与配置
 
 | 页面 | 内容 |

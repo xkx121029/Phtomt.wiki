@@ -7,6 +7,16 @@
 - [常见问题](FAQ)
 - [术语表](Glossary)
 
+**复刻手册**
+- [复刻路线](Reproduction-Guide)
+- [模块与目录](Module-Layout)
+- [构建参考](Build-Reference)
+- [运行时契约](Runtime-Contracts)
+- [资产与工具链](Assets-and-Toolchain)
+- [CI 流水线](CI-Pipeline)
+- [数据与依赖注入](Data-and-DI)
+- [页面与导航](UI-Screens)
+
 **使用与配置**
 - [配置说明](Configuration)
 - [设备通道](Device-Provider)
