@@ -8,7 +8,7 @@
 
 ## 2. 形态判定
 
-`TaskKindDetector` 用词表 + 计分判定任务类型，`TaskRoute` 决定走手机操控、编码委托还是纯对话。**判定只在这一处**，其他模块不许再写启发式。
+`IntentRouter` 调模型完成分流（词表分不清“解释代码”与“改代码”）。`TaskKindDetector` 只做纯函数词表命中，输出 9 个标志（doc / openTarget / open / browse / fetch / assistant / chat / coding / known），用于裁剪提示词区块与注入附加指导；`known=false`（文本为空）时一律保留能力区块，避免误裁。
 
 ## 3. 上下文注入
 

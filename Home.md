@@ -25,6 +25,9 @@
 | [运行时契约](Runtime-Contracts) | AIDL 方法、权限、Manifest 组件 |
 | [资产与工具链](Assets-and-Toolchain) | assets、jniLibs 清单、生成脚本 |
 | [CI 流水线](CI-Pipeline) | 19 个步骤、secrets、三道断言 |
+| [引擎行为参数](Engine-Behavior-Params) | 超时、次数上限、熔断阈值（带文件行号） |
+| [Shizuku 内嵌链路](Shizuku-Embedded) | vendor 模块、拉起命令、就绪判定 |
+| [代码导读](Code-Map) | 逐包逐文件“读它为了知道什么” |
 | [数据与依赖注入](Data-and-DI) | 存储选型、Koin 单例 |
 | [页面与导航](UI-Screens) | Tab、页面目录、Activity |
 

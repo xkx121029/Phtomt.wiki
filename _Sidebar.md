@@ -14,6 +14,9 @@
 - [运行时契约](Runtime-Contracts)
 - [资产与工具链](Assets-and-Toolchain)
 - [CI 流水线](CI-Pipeline)
+- [引擎行为参数](Engine-Behavior-Params)
+- [Shizuku 内嵌链路](Shizuku-Embedded)
+- [代码导读](Code-Map)
 - [数据与依赖注入](Data-and-DI)
 - [页面与导航](UI-Screens)
 
